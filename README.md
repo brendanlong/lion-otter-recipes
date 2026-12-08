@@ -142,11 +142,12 @@ Data is stored at `users/{userId}/recipes/{recipeId}` and `users/{userId}/mealPl
 
 | Resource | Limit | Enforced by |
 |----------|-------|-------------|
-| Image file size | 5 MB | Storage rules + client |
+| Image file size | 5 MB | Storage rules + client (uploads are re-compressed to fit) |
 | Total recipes per user | 1,000 | Client |
 | Total meal plans per user | 5,000 | Client |
 
-Client-side limits are defined in `ResourceLimits.kt`. Exceeding a limit shows an error message in the UI.
+Client-side limits are defined in `ResourceLimits.kt` (the upload size in `ImageUploadPreparer`). Exceeding the recipe or
+meal plan limit shows an error message in the UI.
 
 ## App Setup
 
