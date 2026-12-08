@@ -7,7 +7,6 @@ import com.lionotter.recipes.domain.model.tagKeys
 import com.lionotter.recipes.domain.model.tagUsage
 import com.lionotter.recipes.util.ErrorLog
 import org.ojalgo.optimisation.ExpressionsBasedModel
-import org.ojalgo.optimisation.Optimisation
 import javax.inject.Inject
 
 class GetTagsUseCase @Inject constructor() {

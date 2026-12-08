@@ -7,7 +7,6 @@ import com.lionotter.recipes.domain.model.InstructionSection
 import com.lionotter.recipes.domain.model.Recipe
 import com.lionotter.recipes.util.AppJson
 import kotlin.time.Instant
-import kotlinx.serialization.encodeToString
 
 /**
  * Firestore field names of [RecipeDto] used in queries and partial updates. Must match the

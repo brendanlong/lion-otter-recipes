@@ -138,16 +138,13 @@ Cloud sync is optional — the app works fully offline without it. To enable syn
 
 Data is stored at `users/{userId}/recipes/{recipeId}` and `users/{userId}/mealPlans/{mealPlanId}`, so each user's data is fully isolated. Recipe images are stored in Firebase Storage at `users/{userId}/images/{filename}`.
 
-**Per-user resource limits** are enforced both server-side (via Firebase security rules above) and client-side:
+**Per-user resource limits** are enforced client-side, and the image size limit also by the Storage rules above:
 
 | Resource | Limit | Enforced by |
 |----------|-------|-------------|
-| Recipe document size | 50 KB | Firestore rules + client |
-| Meal plan document size | 10 KB | Firestore rules + client |
 | Image file size | 5 MB | Storage rules + client |
 | Total recipes per user | 1,000 | Client |
 | Total meal plans per user | 5,000 | Client |
-| Total images per user | 1,000 | Client |
 
 Client-side limits are defined in `ResourceLimits.kt`. Exceeding a limit shows an error message in the UI.
 

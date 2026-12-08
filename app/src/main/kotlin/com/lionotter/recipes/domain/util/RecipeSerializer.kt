@@ -1,7 +1,6 @@
 package com.lionotter.recipes.domain.util
 
 import com.lionotter.recipes.domain.model.Recipe
-import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import java.io.File
 import java.util.zip.ZipEntry
